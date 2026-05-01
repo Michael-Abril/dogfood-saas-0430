@@ -1,5 +1,5 @@
 {
-  "name": "my-saas-app",
+  "name": "dogfood-saas-0430",
   "version": "0.1.0",
   "framework": "nextjs",
   "hosting": "static",
@@ -9,6 +9,10 @@
   },
   "database": {
     "provider": "varity",
-    "collections": ["projects", "tasks", "team_members"]
+    "collections": [
+      "projects",
+      "tasks",
+      "team_members"
+    ]
   }
 }
